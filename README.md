@@ -1,9 +1,11 @@
 # Hi, I'm Mina Soliman
 
-I'm an incoming University of Toronto Electrical Engineering student beginning in
-September 2026 and building practical experience across power systems, embedded
-computing, software, and defensive cybersecurity. I enjoy turning engineering
-requirements into systems that can be measured, tested, and explained clearly.
+[**minasoliman.ca**](https://minasoliman.ca/) · [Projects](https://minasoliman.ca/projects.html) · [3D workbench](https://minasoliman.ca/workbench.html)
+
+I'm an Electrical Engineering student at the University of Toronto. I built a
+[Pico 2 W bench instrument](https://minasoliman.ca/pico.html) to measure power and
+RC transients. With UT Wind, I [simulated converter startup](https://minasoliman.ca/ut-wind.html)
+to check when to connect the load.
 
 I'm preparing for Summer 2027 internships and co-ops in electrical/computer
 engineering, embedded systems, controls, software, and technology.
@@ -40,7 +42,7 @@ violations, and timestamp regressions without connecting to a live vehicle netwo
 ## Additional work
 
 - [Trailhead Customer Support API](https://github.com/Mini34/trailhead-claude-support-api) — tested FastAPI service with deterministic business rules, retrieval, structured escalation, and CI
-- [Signal & Self](https://mini34.github.io/signal-and-self/) — accessible, responsive, data-driven digital citizenship portfolio
+- [Digital Citizen Reflection](https://mini34.github.io/digital-citizen-reflection/) — a four-step activity on responsible technology use
 
 ## Current technical focus
 
