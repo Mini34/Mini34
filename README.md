@@ -10,16 +10,23 @@ to check when to connect the load.
 I'm preparing for Summer 2027 internships and co-ops in electrical/computer
 engineering, embedded systems, controls, software, and technology.
 
+## Hardware on my bench
+
+[**Pico 2 W instrument**](https://github.com/Mini34/pico-2w-power-transient-analyzer) · [Calibration and measurements](https://minasoliman.ca/pico.html)
+
+I measured RC time constants of 1.076–1.079 s on the physical prototype. I checked voltage against five reference points and current against a separate shunt measurement.
+
 ## Featured engineering projects
 
-These projects use deterministic simulations and automated tests to demonstrate
-engineering reasoning; they do not claim physical-hardware validation.
+I use repeatable simulations and automated tests to check each project below.
 
 ### [Power Quality Lab](https://github.com/Mini34/power-quality-lab)
 
 A tested AC-signal analysis toolkit that calculates RMS voltage and current, active and
 apparent power, power factor, and frequency before classifying voltage sag, swell,
 no-load, and low-power-factor conditions.
+
+[Interactive demonstration](https://minasoliman.ca/workbench.html#bench-quality)
 
 **Evidence:** electrical calculations · signal processing · Python · automated tests
 
@@ -29,6 +36,8 @@ A deterministic controller for solar, battery, grid, and load power flows. It mo
 state-of-charge limits, charging constraints, a hard grid-import limit, peak shaving,
 grid outages, exports, explicit load shedding, and power-balance checks.
 
+[Interactive demonstration](https://minasoliman.ca/workbench.html#bench-microgrid)
+
 **Evidence:** power systems · controls logic · energy constraints · simulation
 
 ### [CAN Bus Anomaly Lab](https://github.com/Mini34/can-bus-anomaly-lab)
@@ -37,11 +46,13 @@ A defensive CAN-network simulator and intrusion detector that identifies unknown
 message IDs, implausible message rates, invalid payload ranges, rolling-counter
 violations, and timestamp regressions without connecting to a live vehicle network.
 
+[Interactive demonstration](https://minasoliman.ca/workbench.html#bench-can)
+
 **Evidence:** computer engineering · embedded networks · cybersecurity · testing
 
 ## Additional work
 
-- [Trailhead Customer Support API](https://github.com/Mini34/trailhead-claude-support-api) — tested FastAPI service with deterministic business rules, retrieval, structured escalation, and CI
+- [Trailhead Customer Support API](https://github.com/Mini34/trailhead-claude-support-api) — tested FastAPI service with deterministic business rules, retrieval, structured escalation, and CI · [Interactive demonstration](https://minasoliman.ca/workbench.html#bench-trailhead)
 - [Digital Citizen Reflection](https://mini34.github.io/digital-citizen-reflection/) — a four-step activity on responsible technology use
 
 ## Current technical focus
